@@ -1,0 +1,87 @@
+{
+  "categories": [
+    {
+      "name": "Áo thun (T-shirt) aaa",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Áo sơ mi (Shirt)"
+    },
+    {
+      "id": "3",
+      "name": "Quần short "
+    },
+    {
+      "id": "4",
+      "name": "Áo Hoodie"
+    },
+    {
+      "name": "áo khoác nam",
+      "id": "PoE5btGdGCE"
+    },
+    {
+      "name": "ao so mi 0000",
+      "id": "cS0_ogqsPbQ"
+    }
+  ],
+  "products": [
+    {
+      "name": "One Life Graphic T-shirtdd",
+      "image": "/images/aoto.png",
+      "price": 200,
+      "description": "Áo thun vải cotton thoáng mát, họa tiết in nổi sắc nét.",
+      "categoryId": "1",
+      "id": "1"
+    },
+    {
+      "name": "ao so mi",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNbBQA8aQaus0PFudPbl43lEesOjgeMD6pGQ&s",
+      "price": 2000000,
+      "description": "gg",
+      "categoryId": "2",
+      "id": "FpHGyFbtwKs"
+    },
+    {
+      "name": "áo polo",
+      "image": "data:image/jpeg;base64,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",
+      "price": 159000,
+      "description": "đ",
+      "categoryId": "1",
+      "id": "9epuSXlWNVA"
+    }
+  ],
+  "users": [
+    {
+      "name": "dfdfd",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "id": "X5JnXy0nGbI"
+    },
+    {
+      "name": "đ",
+      "email": "admin1@gmail.com",
+      "password": "123",
+      "id": "Zhe_Gfh8Cjc"
+    },
+    {
+      "name": "hao",
+      "email": "admin2@gmail.com",
+      "password": "123",
+      "id": "nzhMtH6gMAw"
+    },
+    {
+      "name": "hao",
+      "email": "hao1@gmail.com",
+      "password": "123",
+      "id": "xD1bFTJM3Pg"
+    },
+    {
+      "name": "THU",
+      "email": "phamhoaithu02112006@gmail.com",
+      "password": "123456789",
+      "id": "BwzvakI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

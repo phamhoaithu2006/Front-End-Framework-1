@@ -1,0 +1,270 @@
+@if (product) {
+<div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <nav class="flex items-center text-gray-500 text-sm md:text-base">
+        <a href="#" class="hover:text-black">Home</a>
+        <span class="mx-2">,</span>
+        <a href="#" class="hover:text-black">Shop</a>
+        <span class="mx-2">,</span>
+        <a href="#" class="hover:text-black">Men</a>
+        <span class="mx-2">,</span>
+        <span class="text-black font-medium truncate">One Life Graphic T-shirt</span>
+    </nav>
+</div>
+<section class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="flex flex-col md:flex-row gap-8 lg:gap-12">
+<div class="w-full lg:w-1/2 flex flex-col-reverse lg:flex-row gap-4">
+<div class="flex flex-row lg:flex-col justify-between w-full lg:w-[170px] gap-4">
+<div class="w-1/3 lg:w-full h-[120px] lg:h-[167px] bg-[#F0EEED] rounded-[20px] cursor-pointer border border-black overflow-hidden">                                                                   
+    <img [src]="product.image" (click)="changeImage(product.image)" class="w-full h-full object-cover object-top">
+ </div>
+<div class="w-1/3 lg:w-full h-[120px] lg:h-[167px] bg-[#F0EEED] rounded-[20px] cursor-pointer border border-transparent opacity-70 hover:opacity-100 overflow-hidden">
+<img src="/images/aobe2.png" (click)="changeImage('/images/aobe2.png')" class="w-full h-full object-cover object-top">
+</div>
+<div class="w-1/3 lg:w-full h-[120px] lg:h-[167px] bg-[#F0EEED] rounded-[20px] cursor-pointer border border-transparent opacity-70 hover:opacity-100 overflow-hidden">
+<img src="/images/aobe3.png" (click)="changeImage('/images/aobe3.png')" class="w-full h-full object-cover object-top">
+</div>
+</div>
+<div class="w-full flex-1 bg-[#F0EEED] rounded-[20px] flex items-center justify-center overflow-hidden h-[350px] lg:h-[530px]">
+<img [src]="mainImageUrl" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+</div>
+</div>
+
+<div class="w-full md:w-1/2">
+    <h1 class="text-3xl md:text-4xl lg:text-[40px] font-black uppercase tracking-tighter mb-2 md:mb-4 leading-tight">
+        <span class="text-black font-medium truncate">{{ product.name }}</span>
+    </h1>
+    
+    <div class="flex items-center gap-2 mb-4">
+        <div class="flex text-[#FFC633]">
+            <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-gray-300" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <span class="text-sm md:text-base text-gray-500">4.5/5</span>
+        </div>
+    <div class="flex items-center gap-3 md:gap-4 mb-6">
+       <span class="text-2xl md:text-3xl font-bold text-black">${{product.price}}</span>
+       <span class="text-2xl md:text-3xl font-bold text-gray-400 line-through">$300</span>
+       <span class="bg-[#FF3333]/10 text-[#FF3333] text-sm md:text-base font-medium px-3 py-1 rounded-full">-40%</span>
+    </div>
+<p class="text-gray-500 text-sm md:text-base mb-8 leading-relaxed">
+    {{ product.description }}
+</p>
+<div class="border-t border-gray-200 mb-6"></div>
+<div class="mb-6">
+    <h4 class="text-gray-500 text-sm md:text-base mb-3">Select Colors</h4>
+    <div class="flex gap-3 md:gap-4">
+        <button class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#4F4631] border-2 border-transparent hover:border-black flex items-center justify-center text-white"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></button>
+        <button class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#314F4A] border-2 border-transparent hover:border-gray-400"></button>
+        <button class="w-9 h-9 md:w-10 md:h-10 rounded-full bg-[#31344F] border-2 border-transparent hover:border-gray-400"></button>
+    </div>
+</div>
+<div class="border-t border-gray-200 mb-6"></div>
+<div class="mb-8"> 
+    <h4 class="text-gray-500 text-sm md:text-base mb-3">Choose Size</h4>
+    <div class="flex flex-wrap gap-3">
+        <button class="px-5 py-2.5 md:px-6 md:py-3 rounded-full bg-[#F0F0F0] text-gray-500 hover:bg-black hover:text-white transition-colors">Small</button>
+            <button class="px-5 py-2.5 md:px-6 md:py-3 rounded-full bg-[#F0F0F0] text-gray-500 hover:bg-black hover:text-white transition-colors">Medium</button>
+            <button class="px-5 py-2.5 md:px-6 md:py-3 rounded-full bg-black text-white transition-colors shadow-lg">Large</button>
+            <button class="px-5 py-2.5 md:px-6 md:py-3 rounded-full bg-[#F0F0F0] text-gray-500 hover:bg-black hover:text-white transition-colors">X-Large</button>
+    </div>
+</div>
+<div class="flex gap-4">
+    <div class="flex items-center justify-between bg-[#F0F0F0] rounded-full px-4 py-3 w-[120px]">
+        <button (click)="decrease()" class="text-xl md:text-2xl w-8 h-8 flex items-center justify-center hover:text-black text-gray-600">-</button>
+        <span class="font-medium text-black">{{ quantity }}</span>
+        <button (click)="increase()" class="text-xl md:text-2xl w-8 h-8 flex items-center justify-center hover:text-black text-gray-600">+</button>
+    </div>
+    <button (click)="addToCart()" class="flex-1 bg-black text-white rounded-full font-medium hover:bg-gray-800 transition-colors shadow-lg">
+        Add to cart
+    </button>
+  </div>
+ </div> 
+ </div>
+</section>
+<section class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 pb-16 md:pb-24">
+    <div class="flex justify-between md:justify-around border-b border-gray-200 mb-6 md:mb-8 overflow-x-auto hide-scroll">
+        <button class="pb-4 px-2 md:px-4 text-gray-500 text-sm md:text-base lg:text-xl font-medium whitespace-nowrap hover:text-black transition-colors"> Product Detail </button>
+     <button class="pb-4 px-2 md:px-4 text-black text-sm md:text-base lg:text-xl font-medium border-b-[3px] border-black whitespace-nowrap">Rating & Reviews </button>
+    <button class="pb-4 px-2 md:px-4 text-gray-500 text-sm md:text-base lg:text-xl font-medium whitespace-nowrap hover:text-black transition-colors">FAQs</button>   
+</div>
+  <div>
+    <div class="flex flex-col sm:flex-row justify-between items-center mb-6 md:mb-8 gap-4">
+        <h3 class="text-xl md:text-2xl font-bold text-black flex items-baseline gap-2">
+                All Reviews <span class="text-gray-500 text-sm md:text-base font-normal">(451)</span>
+        </h3>
+           <div class="flex gap-2 md:gap-3 w-full sm:w-auto"> 
+        <button class="flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-[#F0F0F0] rounded-full hover:bg-gray-200 transition-colors"> 
+            <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+        </button>
+            <button class="hidden md:flex items-center gap-2 px-5 py-3 bg-[#F0F0F0] rounded-full text-black font-medium hover:bg-gray-200 transition-colors"> 
+                Latest <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        <button class="flex-1 sm:flex-none px-6 py-3 bg-black text-white rounded-full font-medium text-sm md:text-base hover:bg-gray-800 transition-colors shadow-lg"> 
+                Write a Review 
+        </button>
+    </div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Samantha D.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable. As a fellow designer, I appreciate the attention to detail. It's become my favorite go-to shirt."
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 14, 2023</p> 
+    </div>
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Alex M.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch. Being a UI/UX designer myself, I'm quite picky about aesthetics, and this t-shirt definitely gets a thumbs up from me."
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 15, 2023</p> 
+    </div>
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Ethan R.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "This t-shirt is a must-have for anyone who appreciates good design. The minimalistic yet powerful graphic speaks volumes. The fit is perfect and the cotton is so soft. I'll definitely be ordering more!"
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 16, 2023</p> 
+    </div>
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Olivia P.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "As a graphic designer, I'm always looking for t-shirts that make a statement. This one does just that! The craftsmanship is superb and the design is truly one-of-a-kind. Highly recommend!"
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 17, 2023</p> 
+    </div>
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Liam K.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "This t-shirt is a game-changer. The design is so fresh and modern, and the quality is outstanding. It's clear that a lot of thought and care went into creating this piece. I'm a fan for life!"
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 18, 2023</p> 
+    </div>
+    <div class="border border-gray-200 rounded-[20px] p-6 md:p-8"> 
+         <div class="flex justify-between items-start mb-3 md:mb-4">
+              <div class="flex text-[#FFC633]">
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>  
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                     <svg class="w-5 h-5 md:w-6 md:h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 
+                </div>
+        <button class="text-gray-400 hover:text-black"> 
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h.01M12 12h.01M19 12h.01M6 12a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0zm7 0a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+        </button>
+    </div>
+        <div class="flex items-center gap-2 mb-3"> 
+            <h4 class="font-bold text-black text-lg md:text-xl">Ava H.</h4>
+            <svg class="text-[#01AB31] w-5 h-5 bg-[#01AB31] rounded-full text-white p-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-4 md:mb-6">  
+            "I'm very impressed with the attention to detail on this t-shirt. From the stitching to the print quality, everything is top-notch. The dynamic graphic adds a touch of sophistication that I love."
+        </p>
+        <p class="text-gray-500 text-sm md:text-base font-medium">Posted on August 19, 2023</p> 
+    </div>   
+    </div>  
+    <div class="mt-8 md:mt-10 flex justify-center">
+        <button class="w-full md:w-auto px-10 py-3.5 rounded-full border border-gray-300 text-black font-medium hover:bg-gray-50 transition-colors">
+            Load More Reviews
+        </button>
+    </div>           
+</div>
+</section>
+<section class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 mb-10">
+        <h2 class="text-3xl md:text-5xl font-extrabold text-black text-center uppercase tracking-tighter mb-10 md:mb-14">
+                  You might also like
+        </h2>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                @for (item of products; track item.id) {
+                <app-product-card
+            [image]="item.image"
+            [name]="item.name"
+            
+            [price]="item.price"
+                                
+                     >
+                </app-product-card>
+                  }  
+            </div>
+</section>
+}
+                
